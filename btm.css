@@ -1,0 +1,31 @@
+
+.btm{
+    width: 120px;
+    height: 42px;
+    border-radius: 10px;
+    color: var(--btm-inputf-text);
+    transition: all 0.3s ease;
+}
+
+.main__btm__add{
+    background-color: var(--btm-add-background);
+}
+
+.main__btm__clear button{
+    background-color: var(--btm-background-clear);
+}
+
+.main__btm__add:hover{
+    background-color: var(--btm-add-hover);
+    color: var(--btm-hover)
+}
+
+.main__btm__clear{
+    display: flex;
+    justify-content: center;
+}
+
+.main__btm__clear button:hover{
+    background-color: var(--btm-background-clear-hover);
+    color: var(--btm-hover)
+}

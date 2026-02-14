@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="main__text">
+            <h1>Анализатор Калорий</h1>
+            <p>введите продукт, вес и получите полный расчёт.</p>
+        </div>
+        
+        <div class="autocomplete-wrapper">
+        <input id="product-name" class="main__input" type="text" placeholder="название продукта">
+        <ul id="autocomplete-list" ></ul>
+        </div>
+        <input id="product-weight" class="main__input" type="number" placeholder="вес (гр)">
+
+        <button id="add-product" class="main__btm__add btm">Добавить</button>
+        <div class="table-section">
+            <table id="products-table">
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Продукт</th>
+                        <th>Вес, гр</th>
+                        <th>Бел, гр</th>
+                        <th>Жиры, гр</th>
+                        <th>Угл, гр</th>
+                        <th>Кал, ккал</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Итого</td>
+                        <td id="total-weight">0</td>
+                        <td id="total-protein">0</td>
+                        <td id="total-fat">0</td>
+                        <td id="total-carbs">0</td>
+                        <td id="total-calories">0</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="main__btm__clear">
+            <button id="clear-table" class="btm">Очистить</button>  
+        </div>
+    </div>   
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.main__text{
+    margin: 10px;
+}
+
+.main__text h1{
+    color: var(--text-h1);
+    font-weight: bold;
+    font-size: 42px;
+}
+
+.main__text p{
+    color: var(--text-p);
+}

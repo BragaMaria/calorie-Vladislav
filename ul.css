@@ -1,0 +1,28 @@
+
+#autocomplete-list{
+    background-color: #1f2937;
+    border-radius: 10px;
+    max-height: 220px;
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    padding: 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    z-index: 10;
+    left: 0;
+    overflow-y: auto;
+    margin: 6px 0 0 ;
+}
+
+#autocomplete-list li{
+    color: var(--btm-inputf-text);
+    padding: 12px 16px;
+    cursor: pointer;   
+}
+
+.autocomplete-wrapper{
+    min-width: 280px;
+    position: relative;
+    
+}

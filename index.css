@@ -1,0 +1,33 @@
+@import url(reset.css);
+@import url(main.css);
+@import url(text.css);
+@import url(input.css);
+@import url(btm.css);
+@import url(table.css);
+@import url(ul.css);
+
+:root{
+    --btm-inputf-text: #ffffff;
+    --btm-hover: #cdcaca;
+    --background-body1: #0e0ea3;
+    --background-body2: #5858e0;
+    --background-main: #090925;
+    --border-input:#363636;
+    --background-input:#23232e;
+    --input-focus: #007bff;
+    --text-h1: #578cb4;
+    --text-p: #787c84;
+    --btm-add-background: #007bff;
+    --btm-add-hover: #043b77;
+    --btm-background-clear:#808080;
+    --btm-background-clear-hover:#3d3d3d;
+}
+
+body{
+    background: linear-gradient(90deg, var(--background-body1), var(--background-body2));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 200px;
+    font-family: "Oswald", sans-serif;
+}
